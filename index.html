@@ -1,392 +1,673 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Por que Jesus Mentiu sobre sua 2ª Vinda? - Jason Ferrer</title>
-    <style>
-        :root {
-            --bg-main: #0c0c0d;
-            --bg-card: #141416;
-            --text-primary: #ffffff;
-            --text-secondary: #b1b1b7;
-            --accent-crimson: #ba1a1a;
-            --accent-crimson-hover: #ff3b30;
-            --whatsapp-green: #25d366;
-            --whatsapp-hover: #20ba5a;
-            --border-color: #232326;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+<title>Por que Jesus Mentiu sobre sua 2ª Vinda? - Jason Ferrer</title>
 
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg-main);
-            color: var(--text-primary);
-            line-height: 1.7;
-            padding: 0;
-        }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-        .wrapper {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0 24px;
-        }
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-        /* Hero Section */
-        .hero {
-            padding: 80px 0 60px 0;
-            border-bottom: 1px solid var(--border-color);
-            background: radial-gradient(circle at top right, rgba(186, 26, 26, 0.15), transparent 60%);
-        }
+<style>
 
-        .hero-grid {
-            display: table;
-            width: 100%;
-            table-layout: fixed;
-        }
+:root{
+    --bg:#090909;
+    --card:#121214;
+    --soft:#1a1a1d;
+    --text:#ffffff;
+    --muted:#a1a1aa;
+    --red:#ff2d2d;
+    --red2:#8b0000;
+    --green:#25d366;
+    --border:rgba(255,255,255,.08);
+}
 
-        .hero-col-left {
-            display: table-cell;
-            width: 45%;
-            vertical-align: top;
-            padding-right: 40px;
-        }
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
 
-        .hero-col-right {
-            display: table-cell;
-            width: 55%;
-            vertical-align: middle;
-        }
+html{
+    scroll-behavior:smooth;
+}
 
-        .book-cover-container {
-            position: relative;
-            text-align: center;
-        }
+body{
+    font-family:'Inter',sans-serif;
+    background:
+    radial-gradient(circle at top right, rgba(255,0,0,.18), transparent 30%),
+    radial-gradient(circle at bottom left, rgba(255,255,255,.03), transparent 20%),
+    #090909;
+    color:var(--text);
+    overflow-x:hidden;
+}
 
-        .book-cover {
-            max-width: 100%;
-            height: auto;
-            border-radius: 8px;
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-        }
+.wrapper{
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+    padding:0 24px;
+}
 
-        .tagline {
-            display: inline-block;
-            background-color: rgba(186, 26, 26, 0.2);
-            color: #ff6b6b;
-            padding: 6px 14px;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            margin-bottom: 20px;
-            border: 1px solid rgba(186, 26, 26, 0.3);
-        }
+/* HERO */
 
-        h1 {
-            font-size: 3rem;
-            font-weight: 800;
-            line-height: 1.15;
-            letter-spacing: -0.03em;
-            margin-bottom: 16px;
-        }
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    position:relative;
+    padding:80px 0;
+}
 
-        h1 span {
-            color: var(--accent-crimson);
-            display: block;
-        }
+.hero::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:
+    linear-gradient(to bottom, transparent, rgba(0,0,0,.7));
+    pointer-events:none;
+}
 
-        .subtitle {
-            font-size: 1.35rem;
-            color: var(--text-secondary);
-            font-weight: 400;
-            margin-bottom: 32px;
-            border-left: 3px solid var(--accent-crimson);
-            padding-left: 16px;
-        }
+.hero-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
 
-        /* Feature Card Section */
-        .synopsis-card {
-            background-color: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 12px;
-            padding: 32px;
-            margin-bottom: 32px;
-        }
+.book-cover-container{
+    text-align:center;
+}
 
-        .synopsis-card p {
-            color: var(--text-secondary);
-            font-size: 1.05rem;
-            margin-bottom: 18px;
-            text-align: justify;
-        }
+.book-cover{
+    width:100%;
+    max-width:420px;
+    border-radius:22px;
+    box-shadow:
+    0 30px 60px rgba(0,0,0,.75),
+    0 0 45px rgba(255,0,0,.18);
+    border:1px solid rgba(255,255,255,.08);
+    transition:.4s;
+}
 
-        .synopsis-card p:last-child {
-            margin-bottom: 0;
-        }
+.book-cover:hover{
+    transform:translateY(-8px) scale(1.02);
+}
 
-        /* Call To Action Buttons */
-        .cta-box {
-            background: linear-gradient(135deg, #18181c 0%, #101012 100%);
-            border: 1px solid var(--border-color);
-            padding: 32px;
-            border-radius: 12px;
-            text-align: center;
-            box-shadow: inset 0 1px 0 rgba(255,255,255,0.05);
-        }
+.tagline{
+    display:inline-block;
+    padding:8px 18px;
+    border-radius:999px;
+    background:rgba(255,0,0,.12);
+    border:1px solid rgba(255,0,0,.25);
+    color:#ff6b6b;
+    font-size:.85rem;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:1px;
+    margin-bottom:24px;
+}
 
-        .cta-title {
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: var(--text-primary);
-            margin-bottom: 16px;
-        }
+h1{
+    font-size:4rem;
+    line-height:1.05;
+    font-weight:900;
+    margin-bottom:22px;
+    letter-spacing:-2px;
+}
 
-        .btn-whatsapp {
-            display: block;
-            background-color: var(--whatsapp-green);
-            color: #ffffff;
-            text-decoration: none;
-            font-size: 1.3rem;
-            font-weight: 700;
-            padding: 18px 32px;
-            border-radius: 8px;
-            box-shadow: 0 8px 24px rgba(37, 211, 102, 0.25);
-            transition: all 0.2s ease;
-            text-shadow: 0 1px 2px rgba(0,0,0,0.2);
-        }
+h1 span{
+    color:var(--red);
+    text-shadow:0 0 20px rgba(255,0,0,.3);
+}
 
-        .btn-whatsapp:hover {
-            background-color: var(--whatsapp-hover);
-            transform: translateY(-2px);
-            box-shadow: 0 12px 28px rgba(37, 211, 102, 0.4);
-        }
+.subtitle{
+    font-size:1.3rem;
+    color:var(--muted);
+    margin-bottom:32px;
+    line-height:1.6;
+    border-left:4px solid var(--red);
+    padding-left:18px;
+}
 
-        .cta-disclaimer {
-            font-size: 0.85rem;
-            color: #6c6c73;
-            margin-top: 14px;
-        }
+/* CARD */
 
-        /* Author Section */
-        .author-section {
-            padding: 80px 0;
-            border-bottom: 1px solid var(--border-color);
-            background-color: rgba(20, 20, 22, 0.4);
-        }
+.synopsis-card{
+    background:rgba(255,255,255,.03);
+    backdrop-filter:blur(12px);
+    border:1px solid var(--border);
+    border-radius:24px;
+    padding:32px;
+    margin-bottom:35px;
+    box-shadow:0 10px 40px rgba(0,0,0,.35);
+}
 
-        .author-table {
-            display: table;
-            width: 100%;
-        }
+.synopsis-card p{
+    color:var(--muted);
+    margin-bottom:18px;
+    font-size:1.05rem;
+    line-height:1.9;
+}
 
-        .author-cell-photo {
-            display: table-cell;
-            width: 30%;
-            vertical-align: top;
-            padding-right: 48px;
-        }
+.synopsis-card p:last-child{
+    margin-bottom:0;
+}
 
-        .author-cell-text {
-            display: table-cell;
-            width: 70%;
-            vertical-align: top;
-        }
+/* CTA */
 
-        .author-img {
-            width: 100%;
-            height: auto;
-            border-radius: 50%;
-            border: 4px solid var(--border-color);
-            box-shadow: 0 16px 32px rgba(0,0,0,0.5);
-            aspect-ratio: 1 / 1;
-            object-fit: cover;
-        }
+.cta-box{
+    background:linear-gradient(145deg,#18181b,#101012);
+    border:1px solid var(--border);
+    border-radius:24px;
+    padding:35px;
+    text-align:center;
+    box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.05),
+    0 10px 40px rgba(0,0,0,.35);
+}
 
-        .author-cell-text h2 {
-            font-size: 2rem;
-            font-weight: 700;
-            margin-bottom: 6px;
-        }
+.cta-title{
+    font-size:1.1rem;
+    margin-bottom:20px;
+    color:#d4d4d8;
+}
 
-        .author-title-sub {
-            color: var(--accent-crimson);
-            font-size: 1rem;
-            text-transform: uppercase;
-            font-weight: 600;
-            letter-spacing: 1px;
-            margin-bottom: 20px;
-        }
+.btn-whatsapp{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:100%;
+    padding:20px;
+    background:linear-gradient(135deg,#25d366,#1faa52);
+    border-radius:14px;
+    text-decoration:none;
+    color:#fff;
+    font-size:1.2rem;
+    font-weight:800;
+    transition:.3s;
+    box-shadow:0 15px 35px rgba(37,211,102,.25);
+}
 
-        .author-bio {
-            color: var(--text-secondary);
-            font-size: 1.1rem;
-            margin-bottom: 24px;
-            text-align: justify;
-        }
+.btn-whatsapp:hover{
+    transform:translateY(-4px);
+    box-shadow:0 20px 45px rgba(37,211,102,.45);
+}
 
-        .social-row {
-            margin-top: 24px;
-        }
-        
-        .social-item {
-            display: inline-block;
-            background-color: var(--bg-card);
-            border: 1px solid var(--border-color);
-            padding: 12px 18px;
-            border-radius: 6px;
-            margin-right: 12px;
-            margin-bottom: 12px;
-            color: var(--text-primary);
-            text-decoration: none;
-            font-size: 0.95rem;
-            transition: all 0.2s ease;
-        }
+.cta-disclaimer{
+    margin-top:15px;
+    font-size:.9rem;
+    color:#71717a;
+}
 
-        .social-item:hover {
-            border-color: rgba(255, 255, 255, 0.2);
-            background-color: #1a1a1e;
-        }
+/* BENEFÍCIOS */
 
-        .social-label {
-            color: #6c6c73;
-            font-size: 0.8rem;
-            display: block;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-            margin-bottom: 2px;
-        }
+.benefits{
+    padding:90px 0;
+}
 
-        .social-value {
-            font-weight: 500;
-        }
+.section-title{
+    text-align:center;
+    font-size:2.6rem;
+    margin-bottom:50px;
+    font-weight:900;
+}
 
-        /* Footer */
-        footer {
-            padding: 40px 0;
-            text-align: center;
-            font-size: 0.9rem;
-            color: #4e4e54;
-            border-top: 1px solid var(--border-color);
-        }
+.benefits-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+}
 
-        /* Responsive Breakpoints */
-        @media (max-width: 850px) {
-            .hero-grid, .hero-col-left, .hero-col-right,
-            .author-table, .author-cell-photo, .author-cell-text {
-                display: block;
-                width: 100%;
-                padding-right: 0;
-            }
-            .hero-col-left {
-                margin-bottom: 40px;
-                text-align: center;
-            }
-            .book-cover {
-                max-width: 280px;
-            }
-            .author-cell-photo {
-                text-align: center;
-                margin-bottom: 24px;
-            }
-            .author-img {
-                max-width: 200px;
-            }
-            h1 {
-                font-size: 2.2rem;
-            }
-        }
-    </style>
+.benefit-card{
+    background:rgba(255,255,255,.03);
+    border:1px solid var(--border);
+    border-radius:24px;
+    padding:30px;
+    transition:.3s;
+}
+
+.benefit-card:hover{
+    transform:translateY(-6px);
+    border-color:rgba(255,255,255,.15);
+}
+
+.benefit-card h3{
+    margin-bottom:16px;
+    color:var(--red);
+}
+
+.benefit-card p{
+    color:var(--muted);
+    line-height:1.8;
+}
+
+/* AUTOR */
+
+.author-section{
+    padding:120px 0;
+    border-top:1px solid rgba(255,255,255,.04);
+}
+
+.author-grid{
+    display:grid;
+    grid-template-columns:280px 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.author-img{
+    width:100%;
+    border-radius:50%;
+    border:4px solid rgba(255,255,255,.06);
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.5),
+    0 0 30px rgba(255,0,0,.1);
+}
+
+.author-cell-text h2{
+    font-size:2.5rem;
+    margin-bottom:10px;
+}
+
+.author-title-sub{
+    color:var(--red);
+    text-transform:uppercase;
+    letter-spacing:2px;
+    margin-bottom:24px;
+    font-size:.9rem;
+    font-weight:700;
+}
+
+.author-bio{
+    color:var(--muted);
+    font-size:1.08rem;
+    line-height:1.9;
+    margin-bottom:30px;
+}
+
+.social-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:14px;
+}
+
+.social-item{
+    background:rgba(255,255,255,.03);
+    border:1px solid var(--border);
+    padding:14px 18px;
+    border-radius:14px;
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+.social-item:hover{
+    transform:translateY(-3px);
+    background:rgba(255,255,255,.05);
+    border-color:rgba(255,255,255,.15);
+}
+
+.social-label{
+    display:block;
+    font-size:.75rem;
+    color:#71717a;
+    margin-bottom:4px;
+    text-transform:uppercase;
+}
+
+.social-value{
+    font-weight:600;
+}
+
+/* FOOTER */
+
+footer{
+    border-top:1px solid rgba(255,255,255,.05);
+    padding:40px 0;
+    text-align:center;
+    color:#71717a;
+}
+
+/* WHATSAPP FIXO */
+
+.whatsapp-float{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:65px;
+    height:65px;
+    background:#25d366;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    font-size:2rem;
+    color:#fff;
+    box-shadow:0 15px 35px rgba(37,211,102,.4);
+    z-index:999;
+    transition:.3s;
+}
+
+.whatsapp-float:hover{
+    transform:scale(1.1);
+}
+
+/* ANIMAÇÕES */
+
+.hidden{
+    opacity:0;
+    transform:translateY(40px);
+    transition:all .8s ease;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* RESPONSIVO */
+
+@media(max-width:950px){
+
+    .hero-grid,
+    .author-grid,
+    .benefits-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero{
+        padding-top:60px;
+    }
+
+    .book-cover{
+        max-width:320px;
+    }
+
+    .book-cover-container{
+        text-align:center;
+    }
+
+    h1{
+        font-size:2.7rem;
+    }
+
+    .subtitle{
+        border:none;
+        padding-left:0;
+    }
+
+    .author-grid{
+        text-align:center;
+    }
+
+    .social-row{
+        justify-content:center;
+    }
+
+    .section-title{
+        font-size:2rem;
+    }
+}
+
+</style>
 </head>
+
 <body>
 
-    <section class="hero">
-        <div class="wrapper">
-            <div class="hero-grid">
-                
-                <div class="hero-col-left">
-                    <div class="book-cover-container">
-                        <img src="https://i.ibb.co/0jKhTKcY/Captura-de-tela-2026-05-25-092449.png" alt="Capa do Livro: Por que Jesus Mentiu sobre sua 2ª Vinda?" class="book-cover">
-                    </div>
-                </div>
+<!-- HERO -->
 
-                <div class="hero-col-right">
-                    <span class="tagline">Lançamento Exclusivo</span>
-                    <h1>Por que Jesus Mentiu <span>sobre sua 2ª Vinda?</span></h1>
-                    <p class="subtitle">Uma crítica contundente à escatologia cristã</p>
+<section class="hero">
 
-                    <div class="synopsis-card">
-                        <p>Sob uma perspetiva crítica e profundamente humanista, Jason Ferrer leva-nos a refletir sobre um dos temas mais controversos da religião: a segunda vinda de Jesus.</p>
-                        <p>Com uma abordagem provocativa e perspicaz, este ex-pastor e reconhecido youtuber brasileiro desafia as crenças estabelecidas, questionando se as promessas de retorno divino são realmente verdadeiras ou se representam apenas uma manipulação da fé.</p>
-                        <p>A obra conduz o leitor por uma jornada intelectual fascinante, explorando minuciosamente as contradições e incertezas que permeiam esta questão central do Cristianismo histórico.</p>
-                    </div>
+<div class="wrapper">
 
-                    <div class="cta-box">
-                        <p class="cta-title">Fale diretamente com o autor e garanta o seu exemplar:</p>
-                        <a href="https://wa.me/5581971151360?text=Ol%C3%A1%2C%20gostaria%20de%20adquirir%20o%20livro%20'Por%20que%20Jesus%20Mentiu%20sobre%20sua%202%C2%AA%20Vinda%3F'%20diretamente%20com%20voc%C3%AA." target="_blank" class="btn-whatsapp">
-                            Adquira comigo no Zap
-                        </a>
-                        <p class="cta-disclaimer">Clique acima para iniciar a conversa no WhatsApp: (81) 97115-1360</p>
-                    </div>
-                </div>
+<div class="hero-grid">
 
-            </div>
-        </div>
-    </section>
+<div class="book-cover-container">
 
-    <section class="author-section">
-        <div class="wrapper">
-            <div class="author-table">
-                
-                <div class="author-cell-photo">
-                    <img src="https://i.ibb.co/fzKv3BDF/Captura-de-tela-2026-05-25-093542.png" alt="Foto de Jason Ferrer" class="author-img">
-                </div>
+<img 
+src="https://i.ibb.co/0jKhTKcY/Captura-de-tela-2026-05-25-092449.png" 
+alt="Livro Jason Ferrer"
+class="book-cover"
+>
 
-                <div class="author-cell-text">
-                    <h2>Jason Ferrer</h2>
-                    <p class="author-title-sub">Ex-Pastor, Investigador e Criador de Conteúdo</p>
-                    
-                    <p class="author-bio">
-                        Conhecido pela sua paixão pela crítica religiosa e pela sua notável habilidade comunicativa, Jason Ferrer é ex-pastor e aluno do curso de Direito. Através das suas análises fundamentadas, ele propõe um mergulho em reflexões profundas sobre a fé, o funcionamento das instituições religiosas e o papel essencial da crença dentro da sociedade contemporânea.
-                    </p>
+</div>
 
-                    <div class="social-row">
-                        <a href="https://www.youtube.com/@alemdafe" target="_blank" class="social-item">
-                            <span class="social-label">YouTube</span>
-                            <span class="social-value">Além da fé com Jason Ferrer</span>
-                        </a>
-                        <a href="http://www.lojaalemdafe.com.br" target="_blank" class="social-item">
-                            <span class="social-label">Site Oficial</span>
-                            <span class="social-value">lojaalemdafe.com.br</span>
-                        </a>
-                        <a href="https://instagram.com/alemdafejason" target="_blank" class="social-item">
-                            <span class="social-label">Instagram</span>
-                            <span class="social-value">@alemdafejason</span>
-                        </a>
-                        <a href="mailto:falecomjasonf@gmail.com" class="social-item">
-                            <span class="social-label">E-mail</span>
-                            <span class="social-value">falecomjasonf@gmail.com</span>
-                        </a>
-                    </div>
-                </div>
+<div>
 
-            </div>
-        </div>
-    </section>
+<span class="tagline">
+Lançamento Exclusivo
+</span>
 
-    <footer>
-        <div class="wrapper">
-            <p>&copy; 2026 Jason Ferrer. Todos os direitos reservados.</p>
-            <p style="margin-top: 8px; font-size: 0.8rem; color: #6c6c73;">Desenvolvido por Guinho</p>
-        </div>
-    </footer>
+<h1>
+Por que Jesus Mentiu
+<span>sobre sua 2ª Vinda?</span>
+</h1>
+
+<p class="subtitle">
+Uma crítica contundente à escatologia cristã moderna.
+</p>
+
+<div class="synopsis-card">
+
+<p>
+Sob uma perspetiva crítica e profundamente humanista, Jason Ferrer conduz o leitor por uma reflexão intensa sobre um dos temas mais controversos da religião cristã.
+</p>
+
+<p>
+Com uma abordagem provocativa e perspicaz, o autor questiona as promessas da segunda vinda de Jesus e desafia interpretações tradicionais que moldaram gerações.
+</p>
+
+<p>
+Uma leitura forte, filosófica e intelectual para quem busca pensar além das narrativas religiosas convencionais.
+</p>
+
+</div>
+
+<div class="cta-box">
+
+<p class="cta-title">
+Fale diretamente com o autor e garanta seu exemplar:
+</p>
+
+<a 
+href="https://wa.me/5581971151360?text=Olá,%20gostaria%20de%20adquirir%20o%20livro."
+target="_blank"
+class="btn-whatsapp"
+>
+📘 ADQUIRIR AGORA NO WHATSAPP
+</a>
+
+<p class="cta-disclaimer">
+Clique acima para conversar diretamente com Jason Ferrer.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BENEFÍCIOS -->
+
+<section class="benefits">
+
+<div class="wrapper">
+
+<h2 class="section-title">
+O que você encontrará neste livro
+</h2>
+
+<div class="benefits-grid">
+
+<div class="benefit-card">
+<h3>Reflexão Profunda</h3>
+<p>
+Uma análise crítica sobre escatologia, promessas messiânicas e interpretações religiosas modernas.
+</p>
+</div>
+
+<div class="benefit-card">
+<h3>Questionamentos Fortes</h3>
+<p>
+O livro desafia crenças estabelecidas e estimula pensamento independente e filosófico.
+</p>
+</div>
+
+<div class="benefit-card">
+<h3>Leitura Impactante</h3>
+<p>
+Escrito em linguagem acessível, intensa e provocativa para prender o leitor do início ao fim.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- AUTOR -->
+
+<section class="author-section">
+
+<div class="wrapper">
+
+<div class="author-grid">
+
+<div>
+
+<img
+src="https://i.ibb.co/fzKv3BDF/Captura-de-tela-2026-05-25-093542.png"
+alt="Jason Ferrer"
+class="author-img"
+>
+
+</div>
+
+<div class="author-cell-text">
+
+<h2>Jason Ferrer</h2>
+
+<p class="author-title-sub">
+Ex-pastor • Investigador • Criador de Conteúdo
+</p>
+
+<p class="author-bio">
+Conhecido pela sua postura crítica e comunicação marcante, Jason Ferrer tornou-se referência em debates sobre religião, fé e sociedade. Através das suas análises, ele propõe uma visão questionadora sobre dogmas religiosos e estruturas institucionais do Cristianismo contemporâneo.
+</p>
+
+<div class="social-row">
+
+<a 
+href="https://www.youtube.com/@alemdafe"
+target="_blank"
+class="social-item"
+>
+<span class="social-label">YouTube</span>
+<span class="social-value">Além da Fé</span>
+</a>
+
+<a 
+href="https://instagram.com/alemdafejason"
+target="_blank"
+class="social-item"
+>
+<span class="social-label">Instagram</span>
+<span class="social-value">@alemdafejason</span>
+</a>
+
+<a 
+href="http://www.lojaalemdafe.com.br"
+target="_blank"
+class="social-item"
+>
+<span class="social-label">Site Oficial</span>
+<span class="social-value">lojaalemdafe.com.br</span>
+</a>
+
+<a 
+href="mailto:falecomjasonf@gmail.com"
+class="social-item"
+>
+<span class="social-label">E-mail</span>
+<span class="social-value">falecomjasonf@gmail.com</span>
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="wrapper">
+
+<p>
+© 2026 Jason Ferrer — Todos os direitos reservados.
+</p>
+
+<p style="margin-top:10px;font-size:.85rem;">
+Desenvolvido por Guinho
+</p>
+
+</div>
+
+</footer>
+
+<!-- BOTÃO FLUTUANTE -->
+
+<a
+href="https://wa.me/5581971151360"
+target="_blank"
+class="whatsapp-float"
+>
+☎
+</a>
+
+<!-- ANIMAÇÕES -->
+
+<script>
+
+const observer = new IntersectionObserver((entries)=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add('show');
+
+}
+
+});
+
+});
+
+document.querySelectorAll(
+'.synopsis-card,.cta-box,.benefit-card,.author-grid'
+).forEach(el=>{
+
+el.classList.add('hidden');
+
+observer.observe(el);
+
+});
+
+</script>
 
 </body>
 </html>
