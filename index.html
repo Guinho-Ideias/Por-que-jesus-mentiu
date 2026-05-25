@@ -156,6 +156,103 @@ h1 span{
     margin-bottom:0;
 }
 
+/* VIDEO */
+
+.video-section{
+    padding:20px 0 80px;
+}
+
+.video-box{
+    position:relative;
+    margin:auto;
+    border-radius:24px;
+    overflow:hidden;
+    border:1px solid var(--border);
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.45),
+    0 0 35px rgba(255,0,0,.12);
+}
+
+.vertical-video{
+    width:100%;
+    max-width:420px;
+    aspect-ratio:9 / 16;
+}
+
+.vertical-video iframe{
+    width:100%;
+    height:100%;
+    border:none;
+}
+
+/* CARROSSEL */
+
+.carousel-section{
+    padding:20px 0 100px;
+}
+
+.carousel{
+    position:relative;
+    max-width:900px;
+    margin:auto;
+    overflow:hidden;
+    border-radius:24px;
+    border:1px solid var(--border);
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.45),
+    0 0 35px rgba(255,0,0,.12);
+    background:#0b0b0b;
+}
+
+.carousel-track{
+    display:flex;
+    transition:transform .5s ease;
+}
+
+.carousel-slide{
+    min-width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#0b0b0b;
+}
+
+.carousel-slide img{
+    width:100%;
+    height:750px;
+    object-fit:contain;
+    object-position:center top;
+    display:block;
+    background:#0b0b0b;
+    padding:10px;
+}
+
+.carousel-buttons{
+    position:absolute;
+    top:50%;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    transform:translateY(-50%);
+    padding:0 15px;
+}
+
+.carousel-btn{
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:rgba(0,0,0,.55);
+    color:white;
+    font-size:1.4rem;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.carousel-btn:hover{
+    background:rgba(255,0,0,.7);
+}
+
 /* CTA */
 
 .cta-box{
@@ -411,14 +508,20 @@ footer{
     .section-title{
         font-size:2rem;
     }
+
+    .vertical-video{
+        max-width:320px;
+    }
+
+    .carousel-slide img{
+        height:520px;
+    }
 }
 
 </style>
 </head>
 
 <body>
-
-<!-- HERO -->
 
 <section class="hero">
 
@@ -495,7 +598,75 @@ Clique acima para conversar diretamente com Jason Ferrer.
 
 </section>
 
-<!-- BENEFÍCIOS -->
+<section class="video-section">
+
+<div class="wrapper">
+
+<h2 class="section-title">
+Assista ao vídeo de apresentação
+</h2>
+
+<div class="video-box vertical-video">
+
+<iframe 
+src="https://www.youtube.com/embed/ohrQN0QD_DA"
+title="Vídeo de apresentação"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="carousel-section">
+
+<div class="wrapper">
+
+<h2 class="section-title">
+Momentos do Autor
+</h2>
+
+<div class="carousel">
+
+<div class="carousel-track">
+
+<div class="carousel-slide">
+<img src="https://i.ibb.co/23tvNmtv/4.jpg" alt="">
+</div>
+
+<div class="carousel-slide">
+<img src="https://i.ibb.co/LhkwCQV2/3.jpg" alt="">
+</div>
+
+<div class="carousel-slide">
+<img src="https://i.ibb.co/FLfKmnLP/2.jpg" alt="">
+</div>
+
+<div class="carousel-slide">
+<img src="https://i.ibb.co/PK9P80L/1.jpg" alt="">
+</div>
+
+</div>
+
+<div class="carousel-buttons">
+
+<button class="carousel-btn" id="prevBtn">
+❮
+</button>
+
+<button class="carousel-btn" id="nextBtn">
+❯
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
 
 <section class="benefits">
 
@@ -534,8 +705,6 @@ Escrito em linguagem acessível, intensa e provocativa para prender o leitor do 
 
 </section>
 
-<!-- AUTOR -->
-
 <section class="author-section">
 
 <div class="wrapper">
@@ -566,37 +735,22 @@ Conhecido pela sua postura crítica e comunicação marcante, Jason Ferrer torno
 
 <div class="social-row">
 
-<a 
-href="https://www.youtube.com/@alemdafe"
-target="_blank"
-class="social-item"
->
+<a href="https://www.youtube.com/@alemdafe" target="_blank" class="social-item">
 <span class="social-label">YouTube</span>
 <span class="social-value">Além da Fé</span>
 </a>
 
-<a 
-href="https://instagram.com/alemdafejason"
-target="_blank"
-class="social-item"
->
+<a href="https://instagram.com/alemdafejason" target="_blank" class="social-item">
 <span class="social-label">Instagram</span>
 <span class="social-value">@alemdafejason</span>
 </a>
 
-<a 
-href="http://www.lojaalemdafe.com.br"
-target="_blank"
-class="social-item"
->
+<a href="http://www.lojaalemdafe.com.br" target="_blank" class="social-item">
 <span class="social-label">Site Oficial</span>
 <span class="social-value">lojaalemdafe.com.br</span>
 </a>
 
-<a 
-href="mailto:falecomjasonf@gmail.com"
-class="social-item"
->
+<a href="mailto:falecomjasonf@gmail.com" class="social-item">
 <span class="social-label">E-mail</span>
 <span class="social-value">falecomjasonf@gmail.com</span>
 </a>
@@ -610,8 +764,6 @@ class="social-item"
 </div>
 
 </section>
-
-<!-- FOOTER -->
 
 <footer>
 
@@ -629,8 +781,6 @@ Desenvolvido por Guinho
 
 </footer>
 
-<!-- BOTÃO FLUTUANTE -->
-
 <a
 href="https://wa.me/5581971151360"
 target="_blank"
@@ -638,8 +788,6 @@ class="whatsapp-float"
 >
 ☎
 </a>
-
-<!-- ANIMAÇÕES -->
 
 <script>
 
@@ -658,7 +806,7 @@ entry.target.classList.add('show');
 });
 
 document.querySelectorAll(
-'.synopsis-card,.cta-box,.benefit-card,.author-grid'
+'.synopsis-card,.cta-box,.benefit-card,.author-grid,.video-box,.carousel'
 ).forEach(el=>{
 
 el.classList.add('hidden');
@@ -666,6 +814,47 @@ el.classList.add('hidden');
 observer.observe(el);
 
 });
+
+const track = document.querySelector('.carousel-track');
+const slides = document.querySelectorAll('.carousel-slide');
+
+let index = 0;
+
+document.getElementById('nextBtn').addEventListener('click', ()=>{
+
+index++;
+
+if(index >= slides.length){
+index = 0;
+}
+
+track.style.transform = `translateX(-${index * 100}%)`;
+
+});
+
+document.getElementById('prevBtn').addEventListener('click', ()=>{
+
+index--;
+
+if(index < 0){
+index = slides.length - 1;
+}
+
+track.style.transform = `translateX(-${index * 100}%)`;
+
+});
+
+setInterval(()=>{
+
+index++;
+
+if(index >= slides.length){
+index = 0;
+}
+
+track.style.transform = `translateX(-${index * 100}%)`;
+
+},4000);
 
 </script>
 
